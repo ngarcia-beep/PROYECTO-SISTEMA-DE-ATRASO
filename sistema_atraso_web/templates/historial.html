@@ -1,0 +1,26 @@
+<h2>📊 Historial de Atrasos</h2>
+
+<table border="1">
+    <tr>
+        <th>Nombre</th>
+        <th>RUT</th>
+        <th>Curso</th>
+        <th>Fecha</th>
+        <th>Hora</th>
+        <th>Total Atrasos</th>
+    </tr>
+
+    {% for d in datos %}
+    <tr>
+        <td>{{ d[0] }}</td>
+        <td>{{ d[1] }}</td>
+        <td>{{ d[2] }}</td>
+        <td>{{ d[3] }}</td>
+        <td>{{ d[4] }}</td>
+        <td>{{ d[5] }}</td>
+    </tr>
+    {% endfor %}
+</table>
+
+<br>
+<a href="/dashboard"> Volver</a>

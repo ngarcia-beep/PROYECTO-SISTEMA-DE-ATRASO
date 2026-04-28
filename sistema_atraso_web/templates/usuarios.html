@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+
+<div class="card">
+<h2>👥 Usuarios</h2>
+
+<table border="1" style="width:100%; text-align:center;">
+<tr>
+    <th>ID</th>
+    <th>Usuario</th>
+    <th>Rol</th>
+    <th>Acción</th>
+</tr>
+
+{% for u in usuarios %}
+<tr>
+    <td>{{ u[0] }}</td>
+    <td>{{ u[1] }}</td>
+    <td>{{ u[2] }}</td>
+    <td>
+        <a href="/eliminar_usuario/{{ u[0] }}">
+            <button style="background:red;color:white;">
+                🗑️ Eliminar
+            </button>
+        </a>
+    </td>
+</tr>
+{% endfor %}
+
+</table>
+
+<br>
+<a href="/dashboard">
+    <button>🔙 Volver</button>
+</a>
+
+</div>
+
+</body>
+</html>

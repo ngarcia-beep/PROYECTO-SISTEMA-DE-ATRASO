@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+
+<h1>Sistema de Atrasos</h1>
+
+<form method="POST">
+<input name="busqueda" placeholder="Buscar RUT / Nombre / Curso">
+<button>Buscar</button>
+</form>
+
+<hr>
+
+{% for r in resultados %}
+<div class="card">
+<p>{{ r[0] }}</p>
+<p>{{ r[1] }}</p>
+<p>{{ r[2] }}</p>
+
+<form action="/registrar" method="POST">
+<input type="hidden" name="rut" value="{{ r[1] }}">
+<button>Registrar atraso</button>
+</form>
+</div>
+{% endfor %}
+
+<a href="/logout">Cerrar sesión</a>
+
+<a href="/historial">
+    <button>Ver historial</button>
+</a>
+
+<a href="/exportar">
+    <button>Exportar Excel</button>
+</a>
+
+<a href="/ver_usuarios">
+    <button>👥 Gestionar Usuarios</button>
+</a>
+
+</body>
+</html>

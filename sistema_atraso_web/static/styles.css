@@ -1,0 +1,56 @@
+body {
+    font-family: Arial;
+    background: #6F91DB;
+    text-align: center;
+}
+.container{
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 400px;
+    margin: auto;
+    margin-top: 50px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+}
+button{
+    background:#0D47A1;
+    color:white;
+    border:none;
+    padding:10px;
+    margin:5px;
+    cursor:pointer;
+    border-radius:5px;
+}
+button:hover{
+    background:#1565C0;
+}
+/* 🖨️ MODO IMPRESIÓN */
+@media print {
+
+    /* ❌ ocultar botones */
+    button, a {
+        display: none !important;
+    }
+
+    /* ❌ eliminar fondo y bordes */
+    body {
+        background: white !important;
+    }
+
+    .card {
+        border: none !important;
+        box-shadow: none !important;
+        width: 100%;
+    }
+
+    /* ❌ quitar márgenes raros */
+    @page {
+        margin: 0;
+    }
+}

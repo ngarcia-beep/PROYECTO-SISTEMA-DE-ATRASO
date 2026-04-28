@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+
+<div class="card"></div>
+<h2>Crear Usuario</h2>
+
+<form method="POST">
+<input name="user" placeholder="Usuario" required>
+
+<input name="password" type="password" placeholder="Clave" required>
+    
+<select name="rol">
+    <option value="admin">Admin</option>
+    <option value="inspector">Inspector</option>
+</select>
+
+<button>Crear Usuario</button>
+</form>
+
+<br>
+<a href="/">
+    <button>Volver al Login</button>
+</a>
+</div>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="/static/styles.css">
+<meta charset="UTF-8">
+<style>
+.comprobante {
+    width: 400px;
+    border: 2px solid black;
+    padding: 15px;
+    margin: auto;
+    background: white;
+    font-family: Arial;
+}
+.header{
+    display: flex;
+    align-items: center;
+}
+.logo{
+    width: 60px;
+    margin-right: 10px;
+}
+.titulo{
+    text-align: center;
+    font-size: 12px;
+    font-weight: bold;
+}
+.linea{
+    border-top:1px dashed black;
+    margin:10px 0;
+}
+.dato{
+    border-top: 1px solid black;
+    margin: 10px 0;
+}
+
+.btn{
+    margin-top:10px;
+    padding:8px;
+    border:none;
+    cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+<div class="comprobante">
+    <div class="header">
+        <img src="/static/logo.png" class="logo">
+</div>
+<h2>COLEGIO BICENTENARIO ESPAÑA</h2>
+<h3>(Inspectoria General)</h3>
+<h4>Autorizacion Ingreso a Clases</h4>
+<h5>(Control de atrasos alumnos)</h5>
+
+<p>Nombre: {{ nombre }}</p>
+<p>Apellidos: {{ apellidos }}</p>
+<p>RUT: {{ rut }}</p>
+<p>Curso: {{ curso }}</p>
+<p>Fecha: {{ fecha }}</p>
+<p>Hora: {{ hora }}</p>
+<br><br>
+
+_______________________<br>
+Firma Inspectora
+<br><br>
+
+<button onclick="window.print()">Imprimir</button>
+<br><br>
+<a href="/dashboard">
+    <button style="
+        background-color:#1565c0;
+        color:White;
+        border:none;
+        padding:10px 20px;
+        font-size:16px;
+        border-radius:5px;
+        cursor:pointer;">
+        Volver
+    </button>
+</a>
+
+</body>
+</html>
